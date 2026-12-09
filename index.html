@@ -50,66 +50,11 @@
 </head>
 <body class="font-sans antialiased selection:bg-maquis/20 selection:text-profond">
 
-  <!-- Définition du contour fidèle de la Corse -->
-  <svg class="hidden" aria-hidden="true">
-    <defs>
-      <clipPath id="corse-clip">
-        <path d="M62 8
-                 C64 14, 65 22, 63 30
-                 C62 36, 61 42, 65 46
-                 C72 52, 78 58, 79 68
-                 C80 80, 76 92, 71 104
-                 C67 113, 62 122, 55 129
-                 C51 132, 47 131, 46 127
-                 C45 123, 42 121, 38 119
-                 C34 117, 34 113, 37 110
-                 C39 107, 36 103, 31 101
-                 C26 99, 25 94, 28 90
-                 C31 86, 29 82, 24 79
-                 C19 76, 20 70, 25 67
-                 C29 65, 28 60, 24 56
-                 C21 53, 23 48, 28 46
-                 C35 43, 42 38, 48 31
-                 C53 25, 56 16, 58 9
-                 C59 6, 61 6, 62 8 Z" />
-      </clipPath>
-    </defs>
-  </svg>
-
   <!-- Navigation -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-profond/10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       <a href="#" class="flex items-center gap-3.5 group">
-        <!-- Logo Corse à rubans colorés -->
-        <svg class="w-10 h-12 shrink-0" viewBox="0 0 100 138" xmlns="http://www.w3.org/2000/svg" aria-label="Logo SRSP Corse">
-          <g clip-path="url(#corse-clip)">
-            <rect x="0" y="0" width="100" height="138" fill="#FAF9F6" />
-            <path d="M-10 20 Q45 5, 110 42 L110 68 Q45 30, -10 48 Z" fill="#0066CC" />
-            <path d="M-10 46 Q48 28, 110 65 L110 92 Q48 54, -10 74 Z" fill="#00B4D8" />
-            <path d="M-10 72 Q52 54, 110 90 L110 116 Q52 78, -10 98 Z" fill="#FF5400" />
-            <path d="M-10 96 Q50 80, 110 114 L110 140 L-10 140 Z" fill="#FFB703" />
-            <path d="M15 0 Q55 35, 92 0 L105 0 L68 48 Q45 35, 12 0 Z" fill="#0D233A" opacity="0.18" />
-          </g>
-          <path d="M62 8
-                   C64 14, 65 22, 63 30
-                   C62 36, 61 42, 65 46
-                   C72 52, 78 58, 79 68
-                   C80 80, 76 92, 71 104
-                   C67 113, 62 122, 55 129
-                   C51 132, 47 131, 46 127
-                   C45 123, 42 121, 38 119
-                   C34 117, 34 113, 37 110
-                   C39 107, 36 103, 31 101
-                   C26 99, 25 94, 28 90
-                   C31 86, 29 82, 24 79
-                   C19 76, 20 70, 25 67
-                   C29 65, 28 60, 24 56
-                   C21 53, 23 48, 28 46
-                   C35 43, 42 38, 48 31
-                   C53 25, 56 16, 58 9
-                   C59 6, 61 6, 62 8 Z"
-                fill="none" stroke="#0D233A" stroke-width="2.2" stroke-linejoin="round" />
-        </svg>
+        <img src="logo-srsp-corse.jpg" alt="Logo SRSP Corse" class="w-12 h-12 rounded-lg object-contain shrink-0" />
         <div>
           <div class="flex items-baseline gap-1.5">
             <span class="font-display font-extrabold text-2xl tracking-tight text-profond">srsp</span>
@@ -183,51 +128,12 @@
 
         <!-- Carte visuelle emblème -->
         <div class="lg:col-span-5">
-          <div class="relative bg-white rounded-3xl p-8 sm:p-10 shadow-xl shadow-profond/5 border border-profond/10">
+          <div class="relative bg-white rounded-3xl p-6 sm:p-8 shadow-xl shadow-profond/5 border border-profond/10">
             <div class="absolute -top-3 -right-3 px-3.5 py-1 rounded-full bg-solaire text-profond font-display font-bold text-xs shadow-sm">
               Réseau Insulaire
             </div>
-            <div class="flex flex-col items-center text-center space-y-6">
-              <svg class="w-36 h-48 shrink-0" viewBox="0 0 100 138" xmlns="http://www.w3.org/2000/svg" aria-label="Emblème Corse SRSP">
-                <g clip-path="url(#corse-clip)">
-                  <rect x="0" y="0" width="100" height="138" fill="#FAF9F6" />
-                  <path d="M-10 20 Q45 5, 110 42 L110 68 Q45 30, -10 48 Z" fill="#0066CC" />
-                  <path d="M-10 46 Q48 28, 110 65 L110 92 Q48 54, -10 74 Z" fill="#00B4D8" />
-                  <path d="M-10 72 Q52 54, 110 90 L110 116 Q52 78, -10 98 Z" fill="#FF5400" />
-                  <path d="M-10 96 Q50 80, 110 114 L110 140 L-10 140 Z" fill="#FFB703" />
-                  <path d="M15 0 Q55 35, 92 0 L105 0 L68 48 Q45 35, 12 0 Z" fill="#0D233A" opacity="0.18" />
-                </g>
-                <path d="M62 8
-                         C64 14, 65 22, 63 30
-                         C62 36, 61 42, 65 46
-                         C72 52, 78 58, 79 68
-                         C80 80, 76 92, 71 104
-                         C67 113, 62 122, 55 129
-                         C51 132, 47 131, 46 127
-                         C45 123, 42 121, 38 119
-                         C34 117, 34 113, 37 110
-                         C39 107, 36 103, 31 101
-                         C26 99, 25 94, 28 90
-                         C31 86, 29 82, 24 79
-                         C19 76, 20 70, 25 67
-                         C29 65, 28 60, 24 56
-                         C21 53, 23 48, 28 46
-                         C35 43, 42 38, 48 31
-                         C53 25, 56 16, 58 9
-                         C59 6, 61 6, 62 8 Z"
-                      fill="none" stroke="#0D233A" stroke-width="2.4" stroke-linejoin="round" />
-              </svg>
-              <div>
-                <div class="font-display font-extrabold text-3xl text-profond tracking-tight">
-                  srsp <span class="text-maquis">CORSE</span>
-                </div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-profond/60 mt-1">
-                  Penser • Partager • Agir pour la santé
-                </p>
-                <p class="text-xs italic text-clementine font-medium mt-0.5">
-                  Sucietà Righjunale di Salute Publica di Corsica
-                </p>
-              </div>
+            <div class="flex flex-col items-center text-center space-y-5">
+              <img src="logo-srsp-corse.jpg" alt="Emblème officiel SRSP Corse — Sucietà Righjunale di Salute Publica di Corsica" class="w-56 h-56 object-contain rounded-xl" />
               <div class="w-full pt-4 border-t border-profond/10 grid grid-cols-3 gap-2 text-center">
                 <div>
                   <span class="block font-display font-bold text-base text-mediterranee">Prévention</span>
@@ -523,9 +429,19 @@
 
       const subject = encodeURIComponent(`[SRSP Corse] Contact / Manifestation d'intérêt — ${nom}`);
       const body = encodeURIComponent(
-        `Bonjour,\n\nJe souhaite rejoindre ou être tenu(e) informé(e) des actualités de la Société Régionale de Santé Publique Corse (SRSP Corse).\n\n` +
-        `Nom : ${nom}\nE-mail : ${email}\nStructure / Profession : ${structure || 'Non précisé'}\nTerritoire : ${territoire}\n\n` +
-        `Message :\n${message || 'Aucun message complémentaire.'}`
+        `Bonjour,
+
+Je souhaite rejoindre ou être tenu(e) informé(e) des actualités de la Société Régionale de Santé Publique Corse (SRSP Corse).
+
+` +
+        `Nom : ${nom}
+E-mail : ${email}
+Structure / Profession : ${structure || 'Non précisé'}
+Territoire : ${territoire}
+
+` +
+        `Message :
+${message || 'Aucun message complémentaire.'}`
       );
 
       feedback.textContent = "Merci ! Votre client de messagerie va s'ouvrir pour transmettre votre message au comité fondateur.";
